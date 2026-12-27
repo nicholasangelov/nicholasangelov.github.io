@@ -63,7 +63,7 @@ h1{font-size:clamp(52px,9vw,148px)}
 <section class="full" id="top">
   <canvas role="img" aria-label="Karman Charlie lifting off over the Mojave Desert, drawn in dots"></canvas>
   <img id="rocket" src="img/rocket.webp" alt="" fetchpriority="high">
-  <nav aria-label="Sections"><a href="#top">Nicholas Angelov</a><a href="#rockets">Rockets</a><a href="#cad">CAD</a><a href="#uni">University</a><a href="#air">Aircraft</a><a href="#vector">Electronics</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Sections"><a href="#top">Nicholas Angelov</a><a href="#charlie">Rockets</a><a href="#cad">CAD</a><a href="#uni">University</a><a href="#air">Aircraft</a><a href="#vector">Electronics</a><a href="#contact">Contact</a></nav>
   <div>
     <h1>Nicholas<br>Angelov</h1>
     <p class="lead">Third-year aerospace engineering student at the University of Sheffield. I design, build and test hardware.</p>
@@ -85,18 +85,29 @@ h1{font-size:clamp(52px,9vw,148px)}
   </div>
 </div></section>
 
+<section class="band" id="charlie" style="padding-top:0"><div class="in">
+  <p class="lab">[01] Rockets</p>
+  <h2>Karman Charlie</h2>
+  <figure style="margin-top:clamp(28px,4vw,56px)"><div class="ph"><img src="img/team-charlie.webp" loading="lazy" width="1260" height="570" alt="The team standing behind Karman Charlie, a long red and black two-stage rocket, in a workshop at FAR" style="height:auto"></div><figcaption>The team with Charlie at FAR, a rocket test site in the Mojave Desert. I’m on the far right.</figcaption></figure>
+  <div class="two">
+    <p>Charlie was a two-stage rocket built by Project Sunride, Sheffield’s student rocketry team. It was simulated to reach 120,000 ft, and we launched it in California in June 2025.</p>
+    <p style="margin-top:0">The second stage didn’t light because of the arming system it carried. For the next rocket, I led the team that built <a href="#vector" style="color:inherit">a new one</a>.</p>
+  </div>
+</div></section>
 <style>
-#rockets>img{object-position:50% 100%}
+#rockets .lead{max-width:25em}#rockets .nums{gap:26px clamp(24px,2.6vw,56px)}#rockets .nums dd{font-size:clamp(34px,3.3vw,60px)}
+#rockets>img{left:auto;right:0;width:auto;max-width:100%;aspect-ratio:16/15;object-position:50% 50%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 38%);mask-image:linear-gradient(90deg,transparent,#000 38%)}
+#rockets::before{background:linear-gradient(90deg,rgba(0,0,0,.6),transparent 56%)}
 .pair{display:grid;grid-template-columns:minmax(0,1778fr) minmax(0,1286fr);gap:24px;margin-top:clamp(36px,5vw,72px)}@media(max-width:800px){.pair{grid-template-columns:minmax(0,1fr)}}
 .did{display:grid;gap:14px}.dark .did li{border-color:#444}.did li{border-top:1px solid #d5d5d5;padding-top:14px}
-@media(max-width:800px){#rockets>img{object-position:54% 100%}#rockets::before{background:linear-gradient(transparent 20%,rgba(0,0,0,.8) 70%)}}
+@media(max-width:1100px){#rockets>img{position:static;height:62svh;margin-inline:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent)}#rockets::before{display:none}#rockets>div{padding-top:24px}}
+@media(max-width:800px){#rockets>img{width:100%;height:56svh;aspect-ratio:auto;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}}
 </style>
 <section class="full" id="rockets">
-  <img src="img/delta-wide.webp" loading="lazy" width="2800" height="2240" alt="Karman Delta leaving the launch tower in the desert, mountains behind">
+  <img src="img/delta-wide.webp" loading="lazy" width="2400" height="2250" alt="Karman Delta leaving the launch tower in the desert, mountains behind">
   <div>
-    <p class="lab">[01] Rockets</p>
     <h2>Karman Delta</h2>
-    <p class="lead">A two-stage rocket, built by about ten of us at Project Sunride, Sheffield’s student rocketry team. Concept to launch in under a year.</p>
+    <p class="lead">The next two-stage rocket, built by about ten of us. Concept to launch in under a year.</p>
     <dl class="nums"><div><dt>simulated height</dt><dd>140,000 ft</dd></div><div><dt>simulated top speed</dt><dd>Mach 3.5</dd></div><div><dt>UK mock launches first</dt><dd>7</dd></div></dl>
   </div>
 </section>
@@ -119,7 +130,7 @@ h1{font-size:clamp(52px,9vw,148px)}
     </div>
   </div>
   <div class="pair">
-    <figure><div class="ph" style="aspect-ratio:16/9"><img src="img/rail.webp" loading="lazy" alt="Two of the team sliding Karman Delta along the launch rail in the desert"></div><figcaption>Loading onto the rail at FAR, a rocket test site in the Mojave Desert.</figcaption></figure>
+    <figure><div class="ph" style="aspect-ratio:16/9"><img src="img/rail.webp" loading="lazy" alt="Two of the team sliding Karman Delta along the launch rail in the desert"></div><figcaption>Loading Delta onto the rail at FAR.</figcaption></figure>
     <figure><div class="ph" style="aspect-ratio:9/7"><img src="img/buckle.webp" loading="lazy" alt="Six of the team in the desert around the red airframe, stuck in the ground"></div><figcaption>The team with the recovered airframe.</figcaption></figure>
   </div>
 </div></section>
@@ -242,7 +253,7 @@ h1{font-size:clamp(52px,9vw,148px)}
   <h2><span>VECTOR.</span> A new arming system.</h2>
   <div class="two">
     <div>
-      <p>VECTOR arms every flight computer on the rocket from a box on the ground. It replaced an older system that had stopped a second stage from lighting.</p>
+      <p>VECTOR arms every flight computer on the rocket from a box on the ground. It replaced the older system that stopped Charlie’s second stage from lighting.</p>
       <p>I led a team of three, and none of us had done electronics before. I took the design through a review with 30 team members, then presented it to the UK Rocketry Association to get it approved to fly.</p>
     </div>
     <div><p class="hundred">100%</p><p class="cap">Worked on all six flights</p></div>
@@ -388,7 +399,7 @@ safe(()=>{
 
 /* Orbiting photos */
 safe(()=>{
- const P=[['flag','The team under the launch tower at FAR.',.8],['uk-launch','One of the UK mock launches.',.67],['loading','Loading the rocket at FAR.',1.33],['fog-launch','UK launch in fog.',.73],['chutes','Descending under parachute.',.67],['team-charlie','Karman Charlie and the team. I’m on the far right.',2],['kdm-lawn','KDM, our full-size mock of Delta.',2.1],['workshop','Delta in the workshop, plugged into VECTOR.',.75],['sunset','Launch crew at the rail.',1.33],['redwoods','Redwoods, California.',1.33]];
+ const P=[['flag','The team under the launch tower at FAR.',.8],['uk-launch','One of the UK mock launches.',.67],['loading','Loading the rocket at FAR.',1.33],['fog-launch','UK launch in fog.',.73],['chutes','Descending under parachute.',.67],['kdm-lawn','KDM, our full-size mock of Delta.',2.1],['workshop','Delta in the workshop, plugged into VECTOR.',.75],['sunset','Launch crew at the rail.',1.33],['redwoods','Redwoods, California.',1.33]];
  const ring=$('#ring'),cap=$('#daycap'),dlg=$('#big');let a=0,tg=0,drag=null,moved=0,vis=false,cur=-1,hold=0;const n=P.length,st=Math.PI*2/n;
  const cards=P.map(([f,c,ar],i)=>{const b=document.createElement('button');b.className='card';b.setAttribute('aria-label','Open photo: '+c);b.innerHTML=`<img src="img/${f}.webp" loading="lazy" alt="" draggable="false"><i></i>`;b.style.setProperty('--ar',ar);
   b.onclick=()=>{if(moved>6)return;dlg.querySelector('img').src=`img/${f}.webp`;dlg.querySelector('img').alt=c;dlg.querySelector('p').textContent=c;dlg.showModal()};
